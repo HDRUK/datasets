@@ -1,4 +1,7 @@
-[![Build](https://github.com/HDRUK/datasets/workflows/collect-datasets/badge.svg)](https://github.com/HDRUK/datasets/actions?query=workflow%3Acollect-datasets)
+> [!CAUTION]
+> **This repository is deprecated and no longer maintained.**
+> 
+> Please migrate to the [HDRUK Gateway API](https://api.healthdatagateway.org/api/documentation)
 
 # HDR UK Gateway Datasets (Daily Extract)
 
